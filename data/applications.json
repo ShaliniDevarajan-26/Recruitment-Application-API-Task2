@@ -1,0 +1,42 @@
+[
+  {
+    "id": "APP-SYN-001",
+    "applicantName": "Asha Kumar",
+    "email": "asha.synthetic@example.com",
+    "jobId": "JOB-SYN-101",
+    "resumeUrl": "https://example.com/synthetic-resume-asha.pdf",
+    "coverLetter": "Synthetic sample record for API demonstration.",
+    "status": "Under Review",
+    "submittedAt": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "id": "APP-SYN-002",
+    "applicantName": "Ravi Demo",
+    "email": "ravi.synthetic@example.com",
+    "jobId": "JOB-SYN-102",
+    "resumeUrl": null,
+    "coverLetter": "",
+    "status": "Applied",
+    "submittedAt": "2026-12-02T11:00:00.000Z"
+  },
+  {
+    "id": "APP-1798555578832-634",
+    "applicantName": "Shalini Demo",
+    "email": "shalini.synthetic@example.com",
+    "jobId": "JOB-SYN-101",
+    "resumeUrl": "https://example.com/synthetic-resume.pdf",
+    "coverLetter": "Synthetic demo application.",
+    "status": "Shortlisted",
+    "submittedAt": "2026-12-29T14:46:18.832Z"
+  },
+  {
+    "id": "APP-1798555906335-706",
+    "applicantName": "Shalini Demo",
+    "email": "shalini.synthetic@example.com",
+    "jobId": "JOB-SYN-101",
+    "resumeUrl": "https://example.com/synthetic-resume.pdf",
+    "coverLetter": "Synthetic demo application.",
+    "status": "Applied",
+    "submittedAt": "2026-12-29T14:51:46.335Z"
+  }
+]

@@ -1,0 +1,4 @@
+record_label,applicant_name,email,job_id,status
+SYNTHETIC-01,Asha Kumar,asha.synthetic@example.com,JOB-SYN-101,Under Review
+SYNTHETIC-02,Ravi Demo,ravi.synthetic@example.com,JOB-SYN-102,Applied
+SYNTHETIC-03,Meena Test,meena.synthetic@example.com,JOB-SYN-101,Shortlisted

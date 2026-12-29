@@ -1,0 +1,28 @@
+{
+  "create": {
+    "method": "POST",
+    "url": "http://localhost:3000/api/applications",
+    "body": {
+      "applicantName": "Shalini Demo",
+      "email": "shalini.synthetic@example.com",
+      "jobId": "JOB-SYN-101",
+      "resumeUrl": "https://example.com/synthetic-resume.pdf",
+      "coverLetter": "Synthetic demo application."
+    },
+    "expectedHttpStatus": 201
+  },
+  "list": { "method": "GET", "url": "http://localhost:3000/api/applications", "expectedHttpStatus": 200 },
+  "filterByJob": { "method": "GET", "url": "http://localhost:3000/api/applications?jobId=JOB-SYN-101", "expectedHttpStatus": 200 },
+  "updateStatus": {
+    "method": "PATCH",
+    "url": "http://localhost:3000/api/applications/APP-SYN-001/status",
+    "body": { "status": "Shortlisted" },
+    "expectedHttpStatus": 200
+  },
+  "invalidEmail": {
+    "method": "POST",
+    "url": "http://localhost:3000/api/applications",
+    "body": { "applicantName": "Demo Applicant", "email": "bad-email", "jobId": "JOB-SYN-101" },
+    "expectedHttpStatus": 400
+  }
+}
